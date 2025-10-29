@@ -1,0 +1,5 @@
+SUCCESS  # <- GT4500
+SUCCESS   # primary fired
+SUCCESS   # secondary fired
+SUCCESS   # both fired (if torpedoes left)
+SUCCESS   # next store fires according to alternating logic

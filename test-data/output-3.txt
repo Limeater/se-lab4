@@ -1,0 +1,4 @@
+SUCCESS  # primary fired
+SUCCESS  # secondary fired
+SUCCESS  # primary fired again
+FAIL  # secondary fired again
